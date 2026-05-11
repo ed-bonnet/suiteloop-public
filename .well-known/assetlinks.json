@@ -1,0 +1,11 @@
+[
+  {
+    "_comment": "Placeholder — à remplir avec le SHA-256 du certificat de signature Android après la première build release. Voir https://developers.google.com/digital-asset-links/v1/getting-started",
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.suiteloop.app",
+      "sha256_cert_fingerprints": []
+    }
+  }
+]
